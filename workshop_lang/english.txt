@@ -47,7 +47,7 @@ Options > Mods > Rest and Resume. Each player sets their own.
 [*]Client only; the server needs nothing. Resuming queues the same vanilla actions a player would, so the server checks them as usual.
 [*]The fitness window's +/- buttons are replaced, so another mod that changes them may clash.
 [*]Safe to add to or remove from an existing save.
-[*]Tested in single player on build 42.22.2. Resting after running out of breath was also seen working on a dedicated server. Continuing after the time runs out and the longer and no-limit times are not tested in multiplayer yet.
+[*]Tested in single player on build 42.23.0. Resting after running out of breath was also seen working on a dedicated server. Continuing after the time runs out and the longer and no-limit times are not tested in multiplayer yet.
 [/list]
 
 Source: https://github.com/TalkingHand/RestAndResume

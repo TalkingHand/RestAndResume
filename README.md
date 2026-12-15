@@ -24,7 +24,7 @@ Options (Options > Mods, per player): on/off, endurance to rest to (default 95%)
 
 ## Compatibility
 
-Client only, no server files. Single player and multiplayer; tested in single player on B42.22.2. The out-of-breath rest and resume was seen working on a dedicated server; continuing after the time runs out and the longer/no-limit exercise times are tested in single player only. The fitness window's +/- buttons are replaced (10..60 as vanilla, then 90/120/180/∞), so another mod that also changes them may clash. Safe to add or remove mid-save. Resuming queues the same vanilla actions a player would queue, so the server validates them as usual. Vanilla hooks are listed in [`vanilla-deps.txt`](vanilla-deps.txt).
+Client only, no server files. Single player and multiplayer; tested in single player on B42.23.0. The out-of-breath rest and resume was seen working on a dedicated server; continuing after the time runs out and the longer/no-limit exercise times are tested in single player only. The fitness window's +/- buttons are replaced (10..60 as vanilla, then 90/120/180/∞), so another mod that also changes them may clash. Safe to add or remove mid-save. Resuming queues the same vanilla actions a player would queue, so the server validates them as usual. Vanilla hooks are listed in [`vanilla-deps.txt`](vanilla-deps.txt).
 
 ## Test
 

@@ -1093,7 +1093,7 @@ function T.onTick()
 			Events.OnTick.Remove(T.onTick)
 			return
 		end
-		T.co = coroutine.create(sc[2])
+		T.co = coroutine.create(sc[2] or function() PZTest.fail("scenario " .. tostring(sc[1]) .. ": function is nil (defined below the scenario list?)") end)
 	end
 	local ok, err = coroutine.resume(T.co)
 	if not ok then check(false, "scenario error", err) end

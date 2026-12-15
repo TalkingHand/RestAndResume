@@ -1,6 +1,6 @@
 version=1
 id=3836875981
-title=[42.22.2] Rest and Resume
+title=[42.23.0] Rest and Resume
 description=When a repeating job stops because your character is out of breath, Rest and Resume has them sit down, catch their breath and go back to the same work.
 description=
 description=[b]No more restarting the same exercise or the same tree by hand every time you run out of breath.[/b]
@@ -50,7 +50,7 @@ description=[list]
 description=[*]Client only; the server needs nothing. Resuming queues the same vanilla actions a player would, so the server checks them as usual.
 description=[*]The fitness window's +/- buttons are replaced, so another mod that changes them may clash.
 description=[*]Safe to add to or remove from an existing save.
-description=[*]Tested in single player on build 42.22.2. Resting after running out of breath was also seen working on a dedicated server. Continuing after the time runs out and the longer and no-limit times are not tested in multiplayer yet.
+description=[*]Tested in single player on build 42.23.0. Resting after running out of breath was also seen working on a dedicated server. Continuing after the time runs out and the longer and no-limit times are not tested in multiplayer yet.
 description=[/list]
 description=
 description=Source: https://github.com/TalkingHand/RestAndResume

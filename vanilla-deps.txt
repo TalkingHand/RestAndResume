@@ -1,5 +1,5 @@
 # RestAndResume: vanilla dependencies (format: _guide/README.md §9)
-# checked: 42.22.2 (pzt 2026-11-15 combined run 080750, RAR 224 PASS: 0.3.0 window 10..180 + no limit, resume rounded to the window steps; infinity sign at 40% checked by picture (run 083 1117 screenshot); tree chop alone run 083549, 32 PASS)
+# checked: 42.23.0 (single player pzt run 131330, combined client _alltest, 2026-12-15: 224 PASS, 0 FAIL; static: vanilla diff 42.22.2→42.23.0, Java patch bytecode, precheck). Before: 42.22.2 (pzt 2026-11-15 combined run 080750, RAR 224 PASS: 0.3.0 window 10..180 + no limit, resume rounded to the window steps; infinity sign at 40% checked by picture (run 083 1117 screenshot); tree chop alone run 083549, 32 PASS)
 # AreaTasks (workshop 3793163745) internals are listed as kind "mod-*" at the end.
 #
 # kind	target	note
@@ -46,7 +46,7 @@ assume	every timed action stop reaches ISBaseTimedAction.stop	subclasses call IS
 assume	endurance moodle levels 0.75/0.5/0.25/0.1	MoodleStat.java:9. Fitness stops above level 2 (<=0.25), chopping at level 4 (<=0.1)
 assume	ISFitnessAction:update forceStops on endurance, movement, endMS, climbing/aiming/furniture	ISFitnessAction.lua:33-50. _rarTired copies this test; a new stop reason that keeps the endurance condition would be resumed
 assume	ISFitnessAction:update forceStops when getTimeInMillis() > endMS (:45-49), Lua stop() follows; the time-up mark copies this test and excludes movement/climbing/aiming/furniture/vehicle
-assume	CANCEL button and Esc stop exercise by Java forceStop, not through update (ISFitnessUI.lua:321-327 action:forceStop, client/OptionScreens/MainScreen.lua:1679 Java CancelAction), so they are never marked as time-up
+assume	CANCEL button and Esc stop exercise by Java forceStop, not through update (ISFitnessUI.lua:321-327 action:forceStop, client/OptionScreens/MainScreen.lua:1687 Java CancelAction (42.23.0)), so they are never marked as time-up
 assume	ISBaseTimedAction.stop resetQueue cancels actions queued behind (ISBaseTimedAction.lua:63, ISTimedActionQueue.lua:101); detection runs before it and sees them
 assume	vanilla window caps at 60 minutes (ISFitnessUI.lua:123); our +/- allow 90/120/180. ISFitnessAction:new: endMS = startMS + timeToExe*60000 (:215), maxTime = getDuration() = 5,000,000 (:200, :216) for any time, progress bar off (:56 setUseProgressBar(false)); so 180 is an ordinary action. No limit is never a number: 60-minute chunks
 lua-wrap	ISFitnessUI.render	:178. After the original, on No limit draws the infinity texture over self.exeTime; sets self._rarInfDrawn. Lua render runs after the children (UIElement.render bytecode: prerender, children, render), so it is on top of the box
